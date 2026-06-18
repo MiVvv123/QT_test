@@ -1,0 +1,48 @@
+# Visual Studio 缓存和用户设置
+.vs/
+*.user
+*.VC.db
+*.VC.opendb
+*.suo
+*.aps
+*.ncb
+
+# 编译输出目录 (包括 x64/Debug, x64/Release, 以及 Qt 生成的 build-* 目录)
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+build-*/
+*.tlog
+*.recipe
+*.ilk
+*.pdb
+*.idb
+*.iobj
+*.ipdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Qt 自动生成的文件 (moc, rcc, uic 输出)
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+*.moc
+*.obj
+*.o
+*.rcc
+*.qrc.depends
+*.qm
+
+# 其他
+*.log
+*.tmp
+Thumbs.db
